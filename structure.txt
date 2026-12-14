@@ -1,0 +1,43 @@
+Features
+- Add and manage training courses.
+- Register students or employees.
+- Enroll participants in courses.
+- Record training attendance.
+- Record assessment marks.
+- Calculate assessment percentages.
+- Track course completion status.
+- Generate unique certificate IDs.
+- Maintain certificate issue records.
+- Search participants and courses.
+- View pending and completed training.
+- Generate course-wise reports.
+- Export participants, attendance, and certificates to CSV.
+- Store records using JSON.
+
+Technologies Used
+- Python
+- JSON
+- CSV
+- Object-Oriented Programming
+- File Handling
+- DateTime
+- UUID
+- Input Validation
+
+Project Structure
+Training_Certification_Manager/
+│
+├── main.py
+├── training_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── .gitkeep
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
